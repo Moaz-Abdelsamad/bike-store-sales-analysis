@@ -48,7 +48,7 @@ Order status is stored as a code: `1` Pending, `2` Processing, `3` Rejected, `4`
 ```
 bike-store-sales-analysis/
 ├── README.md
-├── Bike Store.pbix          # the Power BI report
+├── Bike_Store.pbix          # the Power BI report
 ├── data/                    # the nine source CSVs
 ├── screenshots/             # one image per dashboard page
 ├── sql/
